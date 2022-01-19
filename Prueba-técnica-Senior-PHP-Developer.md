@@ -38,5 +38,5 @@ Tendrás configurado Symfony 5.4 con PHP 8.1 y una base de datos MongoDB ya cone
 
 Para la entrega de la prueba, con enviarnos el enlace a un repositorio público en Github sería suficiente.
 
-PD. Para grabar video, podéis utilizar esta librería: [https://github.com/collab-project/videojs-record](https://github.com/collab-project/videojs-record)
+PD. Para grabar video, podéis utilizar esta librería: [https://collab-project.github.io/videojs-record/#/usage](https://collab-project.github.io/videojs-record/#/usage)
 
