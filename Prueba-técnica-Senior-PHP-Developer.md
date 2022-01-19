@@ -4,9 +4,13 @@
 * Esperamos que le dediques **2 horas como máximo**
 * Puedes entregarla parcialmente solucionada y luego en la entrevista comentarnos detalles sobre las decisiones que has tomado
 
-La prueba es un ejercicio libre en donde queremos ver cómo piensas para llegar al objetivo final, que es guardar en base de datos la **aplicación** a una **oferta** por parte de un **candidato**.
+La prueba es un ejercicio libre en donde queremos ver cómo piensas para llegar al objetivo final. 
 
-Además una de las preguntas de la oferta será de **tipo video**, con lo cual el candidato necesitará grabarse con la webcam para responder a esa pregunta.
+## Qué pedimos...
+
+* Una página donde un candidato pueda aplicar a una oferta de trabajo a través de un formulario sencillo
+* Que una de las preguntas de la oferta sea de tipo video, con lo cual el candidato tendría que utilizar su webcam para responder a la pregunta
+* Una página para listar las candidaturas que se han apuntado a esa oferta y poder visualizar las respuestas de éstas
 
 No hace falta dedicar tiempo a validaciones, estilos etc. Valoraremos aspectos más generales como la arquitectura que utilices, testing, buenas prácticas etc
 
